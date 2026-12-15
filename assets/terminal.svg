@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="438" viewBox="0 0 900 438" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5">
+<style>
+.f{animation:fade .35s ease-out both}
+@keyframes fade{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.c{animation:show 0s linear both}
+@keyframes show{from{opacity:0}to{opacity:1}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.t{fill:#c0caf5}.m{fill:#565f89}.k{fill:#bb9af7;font-weight:700}.a{fill:#1793d1;font-weight:700}.g{fill:#9ece6a}.p{fill:#7aa2f7}.r{fill:#f7768e}
+</style>
+<rect x="0.5" y="0.5" width="899" height="437" rx="12" fill="#13141c" stroke="#2a2e42"/>
+<path d="M0.5 12.5a12 12 0 0 1 12-12h875a12 12 0 0 1 12 12v24h-899z" fill="#1a1b26"/>
+<circle cx="22" cy="18.5" r="6" fill="#f7768e"/>
+<circle cx="42" cy="18.5" r="6" fill="#e0af68"/>
+<circle cx="62" cy="18.5" r="6" fill="#9ece6a"/>
+<text x="450.0" y="23" text-anchor="middle" class="m" font-size="12">mev@arch: ~</text>
+<clipPath id="ty"><rect x="0" y="56" height="20" width="900"><animate attributeName="width" values="0;0;900" keyTimes="0;0.35;1" dur="1.1s" fill="freeze" calcMode="discrete"/></rect></clipPath>
+<text x="28" y="70"><tspan class="g">mev@arch</tspan><tspan class="t"> ~ </tspan><tspan class="p">❯</tspan></text>
+<text x="138" y="70" class="t"><tspan class="c" style="animation-delay:0.30s">f</tspan><tspan class="c" style="animation-delay:0.37s">a</tspan><tspan class="c" style="animation-delay:0.44s">s</tspan><tspan class="c" style="animation-delay:0.51s">t</tspan><tspan class="c" style="animation-delay:0.58s">f</tspan><tspan class="c" style="animation-delay:0.65s">e</tspan><tspan class="c" style="animation-delay:0.72s">t</tspan><tspan class="c" style="animation-delay:0.79s">c</tspan><tspan class="c" style="animation-delay:0.86s">h</tspan></text>
+<text x="28" y="100.0" class="a f" style="animation-delay:1.15s" xml:space="preserve">                  -`</text>
+<text x="28" y="115.5" class="a f" style="animation-delay:1.18s" xml:space="preserve">                 .o+`</text>
+<text x="28" y="131.0" class="a f" style="animation-delay:1.21s" xml:space="preserve">                `ooo/</text>
+<text x="28" y="146.5" class="a f" style="animation-delay:1.24s" xml:space="preserve">               `+oooo:</text>
+<text x="28" y="162.0" class="a f" style="animation-delay:1.27s" xml:space="preserve">              `+oooooo:</text>
+<text x="28" y="177.5" class="a f" style="animation-delay:1.30s" xml:space="preserve">              -+oooooo+:</text>
+<text x="28" y="193.0" class="a f" style="animation-delay:1.33s" xml:space="preserve">            `/:-:++oooo+:</text>
+<text x="28" y="208.5" class="a f" style="animation-delay:1.36s" xml:space="preserve">           `/++++/+++++++:</text>
+<text x="28" y="224.0" class="a f" style="animation-delay:1.39s" xml:space="preserve">          `/++++++++++++++:</text>
+<text x="28" y="239.5" class="a f" style="animation-delay:1.42s" xml:space="preserve">         `/+++ooooooooooooo/`</text>
+<text x="28" y="255.0" class="a f" style="animation-delay:1.45s" xml:space="preserve">        ./ooosssso++osssssso+`</text>
+<text x="28" y="270.5" class="a f" style="animation-delay:1.48s" xml:space="preserve">       .oossssso-````/ossssss+`</text>
+<text x="28" y="286.0" class="a f" style="animation-delay:1.51s" xml:space="preserve">      -osssssso.      :ssssssso.</text>
+<text x="28" y="301.5" class="a f" style="animation-delay:1.54s" xml:space="preserve">     :osssssss/        osssso+++.</text>
+<text x="28" y="317.0" class="a f" style="animation-delay:1.57s" xml:space="preserve">    /ossssssss/        +ssssooo/-</text>
+<text x="28" y="332.5" class="a f" style="animation-delay:1.60s" xml:space="preserve">  `/ossssso+/:-        -:/+osssso+-</text>
+<text x="28" y="348.0" class="a f" style="animation-delay:1.63s" xml:space="preserve"> `+sso+:-`                 `.-/+oso:</text>
+<text x="28" y="363.5" class="a f" style="animation-delay:1.66s" xml:space="preserve">`++:.                           `-/+/</text>
+<text x="28" y="379.0" class="a f" style="animation-delay:1.69s" xml:space="preserve">.`                                 `/</text>
+<text x="340" y="118.3" class="f" style="animation-delay:1.40s"><tspan class="g" font-weight="700">mev</tspan><tspan class="t">@</tspan><tspan class="g" font-weight="700">github</tspan></text>
+<text x="340" y="136.6" class="m f" style="animation-delay:1.47s">──────────</text>
+<text y="154.9" class="f" style="animation-delay:1.54s"><tspan x="340" class="k">Role</tspan><tspan x="422" class="t">Full-stack developer (student)</tspan></text>
+<text y="173.2" class="f" style="animation-delay:1.61s"><tspan x="340" class="k">Backend</tspan><tspan x="422" class="t">Java 21 · Spring Boot · REST APIs</tspan></text>
+<text y="191.4" class="f" style="animation-delay:1.68s"><tspan x="340" class="k">Frontend</tspan><tspan x="422" class="t">Angular · TypeScript · HTML/CSS</tspan></text>
+<text y="209.7" class="f" style="animation-delay:1.75s"><tspan x="340" class="k">Also</tspan><tspan x="422" class="t">PHP · C# · SQL · Bash</tspan></text>
+<text y="228.0" class="f" style="animation-delay:1.82s"><tspan x="340" class="k">OS</tspan><tspan x="422" class="t">Arch Linux x86_64</tspan></text>
+<text y="246.3" class="f" style="animation-delay:1.89s"><tspan x="340" class="k">WM</tspan><tspan x="422" class="t">Hyprland</tspan></text>
+<text y="264.6" class="f" style="animation-delay:1.96s"><tspan x="340" class="k">Shell</tspan><tspan x="422" class="t">fish</tspan></text>
+<text y="282.9" class="f" style="animation-delay:2.03s"><tspan x="340" class="k">Desktop</tspan><tspan x="422" class="t">mev-dots (my own Quickshell shell)</tspan></text>
+<text y="301.2" class="f" style="animation-delay:2.10s"><tspan x="340" class="k">Editor</tspan><tspan x="422" class="t">IntelliJ IDEA</tspan></text>
+<text y="319.5" class="f" style="animation-delay:2.17s"><tspan x="340" class="k">Commits</tspan><tspan x="422" class="t">conventional, in English</tspan></text>
+<text y="337.8" class="f" style="animation-delay:2.24s"><tspan x="340" class="k">Online</tspan><tspan x="422" class="t">since 2022</tspan></text>
+<g class="f" style="animation-delay:2.38s"><rect x="340" y="363.3" width="26" height="14" fill="#414868"/><rect x="366" y="363.3" width="26" height="14" fill="#f7768e"/><rect x="392" y="363.3" width="26" height="14" fill="#9ece6a"/><rect x="418" y="363.3" width="26" height="14" fill="#e0af68"/><rect x="444" y="363.3" width="26" height="14" fill="#7aa2f7"/><rect x="470" y="363.3" width="26" height="14" fill="#bb9af7"/><rect x="496" y="363.3" width="26" height="14" fill="#7dcfff"/><rect x="522" y="363.3" width="26" height="14" fill="#c0caf5"/></g>
+<g class="f" style="animation-delay:2.65s"><text x="28" y="416.5"><tspan class="g">mev@arch</tspan><tspan class="t"> ~ </tspan><tspan class="p">❯</tspan></text><rect class="cur" x="139" y="405.5" width="8" height="14" fill="#c0caf5"/></g>
+</svg>
