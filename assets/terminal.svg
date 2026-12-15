@@ -39,15 +39,14 @@
 <text x="340" y="136.6" class="m f" style="animation-delay:1.47s">──────────────</text>
 <text y="154.9" class="f" style="animation-delay:1.54s"><tspan x="340" class="k">Role</tspan><tspan x="422" class="t">Full-stack developer (student)</tspan></text>
 <text y="173.2" class="f" style="animation-delay:1.61s"><tspan x="340" class="k">Backend</tspan><tspan x="422" class="t">Java 21 · Spring Boot · REST APIs</tspan></text>
-<text y="191.4" class="f" style="animation-delay:1.68s"><tspan x="340" class="k">Frontend</tspan><tspan x="422" class="t">Angular · TypeScript · HTML/CSS</tspan></text>
+<text y="191.4" class="f" style="animation-delay:1.68s"><tspan x="340" class="k">Frontend</tspan><tspan x="422" class="t">Angular · React · TypeScript · HTML/CSS</tspan></text>
 <text y="209.7" class="f" style="animation-delay:1.75s"><tspan x="340" class="k">Also</tspan><tspan x="422" class="t">PHP · C# · SQL · Bash</tspan></text>
 <text y="228.0" class="f" style="animation-delay:1.82s"><tspan x="340" class="k">OS</tspan><tspan x="422" class="t">Arch Linux x86_64</tspan></text>
 <text y="246.3" class="f" style="animation-delay:1.89s"><tspan x="340" class="k">WM</tspan><tspan x="422" class="t">Hyprland</tspan></text>
 <text y="264.6" class="f" style="animation-delay:1.96s"><tspan x="340" class="k">Shell</tspan><tspan x="422" class="t">fish</tspan></text>
 <text y="282.9" class="f" style="animation-delay:2.03s"><tspan x="340" class="k">Desktop</tspan><tspan x="422" class="t">mev-dots (my own Quickshell shell)</tspan></text>
 <text y="301.2" class="f" style="animation-delay:2.10s"><tspan x="340" class="k">Editor</tspan><tspan x="422" class="t">IntelliJ IDEA</tspan></text>
-<text y="319.5" class="f" style="animation-delay:2.17s"><tspan x="340" class="k">Commits</tspan><tspan x="422" class="t">conventional, in English</tspan></text>
-<text y="337.8" class="f" style="animation-delay:2.24s"><tspan x="340" class="k">Online</tspan><tspan x="422" class="t">since 2022</tspan></text>
-<g class="f" style="animation-delay:2.38s"><rect x="340" y="363.3" width="26" height="14" fill="#414868"/><rect x="366" y="363.3" width="26" height="14" fill="#f7768e"/><rect x="392" y="363.3" width="26" height="14" fill="#9ece6a"/><rect x="418" y="363.3" width="26" height="14" fill="#e0af68"/><rect x="444" y="363.3" width="26" height="14" fill="#7aa2f7"/><rect x="470" y="363.3" width="26" height="14" fill="#bb9af7"/><rect x="496" y="363.3" width="26" height="14" fill="#7dcfff"/><rect x="522" y="363.3" width="26" height="14" fill="#c0caf5"/></g>
-<g class="f" style="animation-delay:2.65s"><text x="28" y="416.5" xml:space="preserve"><tspan class="g">mevyona@arch</tspan><tspan class="t"> ~ </tspan><tspan class="p">❯ </tspan><tspan class="cur t">█</tspan></text></g>
+<text y="319.5" class="f" style="animation-delay:2.17s"><tspan x="340" class="k">Online</tspan><tspan x="422" class="t">since 2022</tspan></text>
+<g class="f" style="animation-delay:2.31s"><rect x="340" y="345.1" width="26" height="14" fill="#414868"/><rect x="366" y="345.1" width="26" height="14" fill="#f7768e"/><rect x="392" y="345.1" width="26" height="14" fill="#9ece6a"/><rect x="418" y="345.1" width="26" height="14" fill="#e0af68"/><rect x="444" y="345.1" width="26" height="14" fill="#7aa2f7"/><rect x="470" y="345.1" width="26" height="14" fill="#bb9af7"/><rect x="496" y="345.1" width="26" height="14" fill="#7dcfff"/><rect x="522" y="345.1" width="26" height="14" fill="#c0caf5"/></g>
+<g class="f" style="animation-delay:2.58s"><text x="28" y="416.5" xml:space="preserve"><tspan class="g">mevyona@arch</tspan><tspan class="t"> ~ </tspan><tspan class="p">❯ </tspan><tspan class="cur t">█</tspan></text></g>
 </svg>

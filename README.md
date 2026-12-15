@@ -5,12 +5,12 @@
 ### `❯ whoami`
 
 Full-stack developer in training. I build **REST APIs with Java & Spring Boot**, front-ends with
-**Angular & TypeScript**, and I spend way too much time making my Linux desktop feel *just right*.
+**Angular, React & TypeScript**, and I spend way too much time making my Linux desktop feel *just right*.
 
 ### `❯ ls ~/stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,js,html,css,php,cs,dotnet,mysql,maven&theme=dark" alt="Java, Spring, Angular, TypeScript, JavaScript, HTML, CSS, PHP, C#, .NET, MySQL, Maven"><br>
+  <img src="https://skillicons.dev/icons?i=java,spring,angular,react,ts,js,html,css,php,cs,dotnet,mysql,maven&theme=dark" alt="Java, Spring, Angular, React, TypeScript, JavaScript, HTML, CSS, PHP, C#, .NET, MySQL, Maven"><br>
   <img src="https://skillicons.dev/icons?i=git,linux,arch,bash,qt,idea&theme=dark" alt="Git, Linux, Arch Linux, Bash, Qt/QML, IntelliJ IDEA">
 </p>
 
