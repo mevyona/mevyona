@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" alt="mev@arch — fastfetch: full-stack developer, Java / Spring Boot / Angular, Arch Linux + Hyprland" width="100%">
+  <img src="assets/terminal.svg" alt="mevyona@arch — fastfetch: full-stack developer, Java / Spring Boot / Angular, Arch Linux + Hyprland" width="100%">
 </p>
 
 ### `❯ whoami`

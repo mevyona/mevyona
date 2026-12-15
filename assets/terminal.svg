@@ -13,10 +13,9 @@
 <circle cx="22" cy="18.5" r="6" fill="#f7768e"/>
 <circle cx="42" cy="18.5" r="6" fill="#e0af68"/>
 <circle cx="62" cy="18.5" r="6" fill="#9ece6a"/>
-<text x="450.0" y="23" text-anchor="middle" class="m" font-size="12">mev@arch: ~</text>
+<text x="450.0" y="23" text-anchor="middle" class="m" font-size="12">mevyona@arch: ~</text>
 <clipPath id="ty"><rect x="0" y="56" height="20" width="900"><animate attributeName="width" values="0;0;900" keyTimes="0;0.35;1" dur="1.1s" fill="freeze" calcMode="discrete"/></rect></clipPath>
-<text x="28" y="70"><tspan class="g">mev@arch</tspan><tspan class="t"> ~ </tspan><tspan class="p">❯</tspan></text>
-<text x="138" y="70" class="t"><tspan class="c" style="animation-delay:0.30s">f</tspan><tspan class="c" style="animation-delay:0.37s">a</tspan><tspan class="c" style="animation-delay:0.44s">s</tspan><tspan class="c" style="animation-delay:0.51s">t</tspan><tspan class="c" style="animation-delay:0.58s">f</tspan><tspan class="c" style="animation-delay:0.65s">e</tspan><tspan class="c" style="animation-delay:0.72s">t</tspan><tspan class="c" style="animation-delay:0.79s">c</tspan><tspan class="c" style="animation-delay:0.86s">h</tspan></text>
+<text x="28" y="70" xml:space="preserve"><tspan class="g">mevyona@arch</tspan><tspan class="t"> ~ </tspan><tspan class="p">❯ </tspan><tspan class="c t" style="animation-delay:0.30s">f</tspan><tspan class="c t" style="animation-delay:0.37s">a</tspan><tspan class="c t" style="animation-delay:0.44s">s</tspan><tspan class="c t" style="animation-delay:0.51s">t</tspan><tspan class="c t" style="animation-delay:0.58s">f</tspan><tspan class="c t" style="animation-delay:0.65s">e</tspan><tspan class="c t" style="animation-delay:0.72s">t</tspan><tspan class="c t" style="animation-delay:0.79s">c</tspan><tspan class="c t" style="animation-delay:0.86s">h</tspan></text>
 <text x="28" y="100.0" class="a f" style="animation-delay:1.15s" xml:space="preserve">                  -`</text>
 <text x="28" y="115.5" class="a f" style="animation-delay:1.18s" xml:space="preserve">                 .o+`</text>
 <text x="28" y="131.0" class="a f" style="animation-delay:1.21s" xml:space="preserve">                `ooo/</text>
@@ -36,8 +35,8 @@
 <text x="28" y="348.0" class="a f" style="animation-delay:1.63s" xml:space="preserve"> `+sso+:-`                 `.-/+oso:</text>
 <text x="28" y="363.5" class="a f" style="animation-delay:1.66s" xml:space="preserve">`++:.                           `-/+/</text>
 <text x="28" y="379.0" class="a f" style="animation-delay:1.69s" xml:space="preserve">.`                                 `/</text>
-<text x="340" y="118.3" class="f" style="animation-delay:1.40s"><tspan class="g" font-weight="700">mev</tspan><tspan class="t">@</tspan><tspan class="g" font-weight="700">github</tspan></text>
-<text x="340" y="136.6" class="m f" style="animation-delay:1.47s">──────────</text>
+<text x="340" y="118.3" class="f" style="animation-delay:1.40s"><tspan class="g" font-weight="700">mevyona</tspan><tspan class="t">@</tspan><tspan class="g" font-weight="700">github</tspan></text>
+<text x="340" y="136.6" class="m f" style="animation-delay:1.47s">──────────────</text>
 <text y="154.9" class="f" style="animation-delay:1.54s"><tspan x="340" class="k">Role</tspan><tspan x="422" class="t">Full-stack developer (student)</tspan></text>
 <text y="173.2" class="f" style="animation-delay:1.61s"><tspan x="340" class="k">Backend</tspan><tspan x="422" class="t">Java 21 · Spring Boot · REST APIs</tspan></text>
 <text y="191.4" class="f" style="animation-delay:1.68s"><tspan x="340" class="k">Frontend</tspan><tspan x="422" class="t">Angular · TypeScript · HTML/CSS</tspan></text>
@@ -50,5 +49,5 @@
 <text y="319.5" class="f" style="animation-delay:2.17s"><tspan x="340" class="k">Commits</tspan><tspan x="422" class="t">conventional, in English</tspan></text>
 <text y="337.8" class="f" style="animation-delay:2.24s"><tspan x="340" class="k">Online</tspan><tspan x="422" class="t">since 2022</tspan></text>
 <g class="f" style="animation-delay:2.38s"><rect x="340" y="363.3" width="26" height="14" fill="#414868"/><rect x="366" y="363.3" width="26" height="14" fill="#f7768e"/><rect x="392" y="363.3" width="26" height="14" fill="#9ece6a"/><rect x="418" y="363.3" width="26" height="14" fill="#e0af68"/><rect x="444" y="363.3" width="26" height="14" fill="#7aa2f7"/><rect x="470" y="363.3" width="26" height="14" fill="#bb9af7"/><rect x="496" y="363.3" width="26" height="14" fill="#7dcfff"/><rect x="522" y="363.3" width="26" height="14" fill="#c0caf5"/></g>
-<g class="f" style="animation-delay:2.65s"><text x="28" y="416.5"><tspan class="g">mev@arch</tspan><tspan class="t"> ~ </tspan><tspan class="p">❯</tspan></text><rect class="cur" x="139" y="405.5" width="8" height="14" fill="#c0caf5"/></g>
+<g class="f" style="animation-delay:2.65s"><text x="28" y="416.5" xml:space="preserve"><tspan class="g">mevyona@arch</tspan><tspan class="t"> ~ </tspan><tspan class="p">❯ </tspan><tspan class="cur t">█</tspan></text></g>
 </svg>
